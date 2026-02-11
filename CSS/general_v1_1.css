@@ -1,0 +1,45 @@
+body
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+p.results
+{
+	color: #047;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-style: italic;
+	font-size: 12px;
+}
+
+p.warning-small
+{
+	color: #047;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-style: italic;
+	font-size: 11px;
+}
+
+a:link {
+	color: #047;
+/*	text-decoration: none;*/
+}
+
+a:visited{
+	color: #036;
+/*	text-decoration: line-through;*/
+}
+
+/*
+a:hover{
+	color: #000;
+	text-decoration:none;
+}
+*/
+
+a:active{
+	color: #000;
+}
+
+input {
+	font: normal 12px Verdana, Arial, Helvetica, sans-serif;
+}

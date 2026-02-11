@@ -1,0 +1,97 @@
+/* 
+	Clean and crisp table styles
+	written by Mats Lindblad http://blogs.su.se/matlin/
+*/
+
+table.formtable {
+	font: normal 90%/100% Verdana, Arial, Helvetica, sans-serif;
+	border-collapse: collapse;
+	border: 3px solid #f0f8ff;
+	/*border-top: 5px double #87CEFA;
+	border-bottom: 5px double #87CEFA;*/
+}
+
+table.formtableNoTop {
+	border-top: none !important;
+}
+
+table.formtableNoBottom {
+	border-bottom: none !important;
+}
+
+table.formtable th {
+	/*font: bold 1.1em/120% Verdana, Arial, Helvetica, sans-serif;*/
+	padding: 5px 10px;
+	/*font-variant: small-caps;*/
+	color: #047;
+	font-weight: bold;
+	text-align: left;
+	letter-spacing: -1px;
+}
+
+table.formtable thead th {
+	border-top: 1px solid #87CEFA;
+	border-bottom: 1px solid #87CEFA;
+	font-weight: bold;
+	white-space: nowrap;
+	background: #B0C6D9;
+}
+
+table.formtable tbody td, table.formtable tbody th {
+	padding: 5px 10px;
+	background: #fff;
+	color: #000;
+}
+
+table.formtable tbody th {
+	color: #047;
+	font-weight: normal;
+	font-variant: normal;
+	font-size: 1em;
+}
+
+table.formtable tbody tr.odd {
+	border: 1px solid #87CEFA;
+}
+
+table.formtable tbody tr.odd td, table.formtable tbody tr.odd th {
+	background: #F0F8FF;
+}
+
+table.formtable tbody tr.even {
+	border: 1px solid #87CEFA;
+}
+
+table.formtable td input {
+	font: normal 90%/100% Verdana, Arial, Helvetica, sans-serif;
+}
+
+table.formtable tfoot td, table.formtable tfoot th {
+	border: none;
+	padding-top: 10px;
+}
+
+table.formtable a:link {
+	/*color: #DC143C;*/
+	color: #047;
+}
+
+table.formtable th a:link {
+	color: #047;
+	/*text-decoration: none;*/
+}
+
+table.formtable a:visited{
+	color: #036;
+	/*text-decoration: line-through;*/
+}
+
+/*
+table.formtable a:hover{
+	color: #000;
+	text-decoration:none;
+}
+*/
+table.formtable a:active{
+	color: #000;
+}

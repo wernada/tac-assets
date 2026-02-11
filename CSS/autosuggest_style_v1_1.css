@@ -1,0 +1,9 @@
+table.tatInput {
+	color: black;
+	background-color: white;
+	font: normal 12px Verdana, Arial, Helvetica, sans-serif;
+}
+
+table.tatInput tr.highlighted {
+	background-color: #CAE8EA;	
+}

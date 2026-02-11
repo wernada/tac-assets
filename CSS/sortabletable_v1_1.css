@@ -1,0 +1,234 @@
+/*
+   Add the following to your CSS file should you wish the cursor to
+   "wait" while the script is processing the sort
+
+body.sort-active *
+        {
+        cursor:wait;
+        }
+*/
+
+table.sortabletable
+        {
+        width: auto;
+        padding: 0;
+        margin: 0 auto 1.5em auto;
+        border-left: 1px solid #C1DAD7;
+		border-right: 1px solid #C1DAD7;
+		border-top: 1px solid #C1DAD7;
+		border-bottom: 1px solid #C1DAD7;
+        border-collapse:collapse;
+		/*font: normal 90%/100% Verdana, Arial, Helvetica, sans-serif;*/
+		font: normal 11px Verdana, Arial, Helvetica, sans-serif;
+        }
+.cs1
+        {
+        width:30em;
+        }
+.cs2
+        {
+        width:20em;
+        }
+.cs1 td,
+.cs2 td,
+#scientificNotation
+        {
+        text-align:right;
+        }
+caption
+        {
+        padding: 0 0 5px 0;
+        margin:0 auto;
+        width:auto;
+        /*font: italic 11px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;*/
+		font: italic 11px Verdana, Arial, Helvetica, sans-serif;
+        text-align: right;
+        }
+table.sortabletable thead tr
+        {
+ 		background-color: #CAE8EA;
+        }
+table.sortabletable th
+        {
+        font: bold 10px/22px Verdana, Arial, Helvetica, sans-serif;
+		/*font: bold 10px/22px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;*/
+        color: #4f6b72;
+        border-right: 1px solid #C1DAD7;
+        border-bottom: 1px solid #C1DAD7;
+        border-top: 1px solid #C1DAD7;
+        letter-spacing: 1px;
+        /*text-transform: uppercase;*/
+        text-align: left;
+        padding: 8px 12px 4px 12px;
+        /*background: #CAE8EA url(http://image.exct.net/lib/fec715797563037d/m/2/sortable_table_bg_header.jpg) no-repeat;*/
+		/*background: #047 url(../media/bg_header.jpg) no-repeat;*/
+        vertical-align:middle;
+        }
+table.sortabletable td.total
+        {
+        border-top: 0;
+        border-left: 0;
+        border-right: 1px solid #C1DAD7;
+        background: none;
+        text-align:right;
+        font-weight:bold;
+        text-transform:uppercase;
+        letter-spacing:1px;
+        }
+table.sortabletable th.sortable,
+table.sortabletable th.sortable-text,
+table.sortabletable th.sortable-date,
+table.sortabletable th.sortable-keep,
+table.sortabletable th.sortable-date-dmy,
+table.sortabletable th.sortable-numeric,
+table.sortabletable th.sortable-currency,
+table.sortabletable th.sortable-sortByTwelveHourTimestamp,
+table.sortabletable th.sortable-sortIPAddress,
+table.sortabletable th.sortable-sortEnglishLonghandDateFormat,
+table.sortabletable th.sortable-sortScientificNotation,
+table.sortabletable th.sortable-sortImage,
+table.sortabletable th.sortable-sortFileSize,
+table.sortabletable th.sortable-sortAlphaNumeric,
+table.sortabletable th.sortable-sortEnglishDateTime
+
+        {
+        cursor:pointer;
+        background: #CAE8EA url() no-repeat;
+        /*padding: 8px 12px 4px 16px;*/
+		padding: 8px 12px 4px 12px;
+        }
+table.sortabletable th.forwardSort
+        {
+/*        background:#CAE8EA url(http://image.exct.net/lib/fec715797563037d/m/2/arrow_desc.gif) no-repeat 0 0;*/
+        }
+table.sortabletable th.reverseSort
+        {
+/*        background:#CAE8EA url(http://image.exct.net/lib/fec715797563037d/m/2/arrow_asc.gif) no-repeat 0 0;*/
+        }
+table.sortabletable thead th {
+	white-space: nowrap;
+	border-top: 1px solid #C1DAD7;
+	border-bottom: 1px solid #C1DAD7;
+}
+table.sortabletable thead th.forwardSort a,
+table.sortabletable thead th.reverseSort a
+        {
+        color:#000;
+        text-decoration:none;
+        }
+/*
+These styles should be added when very long tables are expected
+table.sortabletable th.sort-active
+        {
+        background:#CAE8EA url(../media/bg_header_sorting.jpg) no-repeat 0 0;
+        cursor:wait;
+        }
+table.sortabletable th.sort-active a
+        {
+        color:#a80000 !important;
+        cursor:wait;
+        }
+*/
+table.sortabletable th a
+        {
+        text-decoration:none;
+        color: #4f6b72;
+        background:transparent;
+        }
+table.sortabletable td a
+        {
+        text-decoration:none;
+        color:#239;
+        background:transparent;
+        }
+table.sortabletable td img
+        {
+        margin:0 auto;
+        /*border:3px solid #ddd;*/
+        }
+table.sortabletable td a:hover
+        {
+        color:#a84444;
+        border-bottom:1px dotted #a80000;
+        background:transparent;
+        }
+table.sortabletable td
+        {
+        /*font: normal 11px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;*/
+		font: normal 11px Verdana, Arial, Helvetica, sans-serif;
+        border-right: 1px solid #C1DAD7;
+        border-bottom: 1px solid #C1DAD7;
+        padding: 6px 12px 6px 12px;
+        /*color: #4f6b72;*/
+		color: #000000;
+        }
+table.sortabletable td input
+        {
+		font: normal 11px Verdana, Arial, Helvetica, sans-serif;
+		width: 100%;
+		line-height: 22px;
+		padding: 0;
+    }
+table.sortabletable td input[type="button"]
+        {
+		font-size: 12px;
+		padding: 3px;
+    }
+table.sortabletable td select
+        {
+		font: normal 11px Verdana, Arial, Helvetica, sans-serif;
+		width: 100%;
+		height: 26px;
+		padding: 0;
+    }
+table.sortabletable td.lft
+        {
+        text-align:left;
+     }
+table.sortabletable td.column0
+        {
+        text-align: center;
+		white-space: nowrap;
+    }
+table.sortabletable tr
+	{
+		height: 33px;
+		}
+table.sortabletable tr.alt
+        {
+        background: #F5FAFA;
+        color: #797268;
+        }
+
+/* Poor old Internet Explorer 6 has a bug that means we can't use background images for the table rows
+   as it trys to download the image each and every time that it is used (which means a 1000 row table
+   will produce 1000 http requests for the image in question) */
+table.sortabletable tr[class="alt"] td
+        {
+        background: #F5FAFA url(../media/td_alt.jpg) no-repeat;
+        }
+table.sortabletable td[class~="alt"]
+        {
+        background: #edf3f3 url(../media/col_alt.jpg) no-repeat !important;
+        }
+/* Poor old Internet Explorer won't see the next two rules either as it doesn't get :first-child */
+table.sortabletable tbody tr.alt /*td:first-child*/
+        {
+        /*background: #F5FAFA url(../media/bullet2.gif) no-repeat;*/
+        font-weight:bold;
+        }
+table.sortabletable tbody tr /*td:first-child*/
+        {
+        /*background: #fff url(../media/bullet1.gif) no-repeat;*/
+        font-weight:bold;
+        }
+/* Image free rules for Internet Explorer < 7 */
+* html tr.alt td
+        {
+        background-color:#F5FAFA;
+        }
+* html tr td.alt,
+* html tr.alt td.alt
+        {
+        background-color:#edf3f3;
+        }
